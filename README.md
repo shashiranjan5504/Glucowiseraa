@@ -23,9 +23,13 @@ OUR Streamlit FRONTEND SITE:- https://glucowiseraa.streamlit.app/
 <------------------------------------------------------------------------------------>
 
 DEVELOPED BY:-
+<br>
 SHASHI RANJAN,
+<br>
 ROHAN RAJ,
+<br>
 ADARSH KUMAR TIWARI,
+<br>
 AKASH KUMAR.
 
 
